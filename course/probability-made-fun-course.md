@@ -952,7 +952,7 @@ Module 5, Lesson 2: Catch the Cheat: Mystery Dice and the Fit Check
 
 3. Now for the real mystery: change The dice are to Mystery. The Tool secretly decides whether the die is fair or loaded, and if it is loaded, which face is the favorite. The theory marks always assume a fair die, so your job is to find out whether the results disagree with that theory.
 
-4. Open the Learn sheet and tap the Try this preset called Catch the cheat, which hides a fresh mystery for you. Check the trial chips, choose the 10 chip, and press Run five times so you have 50 rolls. Look at the bars: is any face sticking out, or is it just normal wobble?
+4. Open the Learn sheet and tap the Try this preset called Catch the cheat, which hides a fresh mystery for you. It also sets up 50 rolls at a fast speed, so the Run button now says Run 50, and you can press it. Look at the bars: is any face sticking out, or is it just normal wobble?
 
 5. Now scroll to the card called "Does the whole shape fit the theory?", which sits below the tiles in the "Observed vs. theory" panel. This is the fit check, and it compares every bar with the theory at once using a method called a chi-square test. If it says Need more trials, keep rolling, because it needs enough rolls for each outcome to expect at least five results.
 

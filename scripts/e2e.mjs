@@ -166,6 +166,8 @@ await check('Learn sheet: lesson, basics and a Try-this preset', async () => {
   await page.waitForSelector('#sheet', { state: 'hidden' });
   const cfg = await page.evaluate(() => window.probLab.session.config);
   assert.equal(cfg.dice, 5);
+  assert.equal(await page.evaluate(() => window.probLab.state.trials), 20000);
+  assert.match(await page.textContent('#runLabel'), /Run 20K/);
 });
 
 await check('settings: fixed seed makes runs repeatable', async () => {

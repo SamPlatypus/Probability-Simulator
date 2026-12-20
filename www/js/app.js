@@ -757,7 +757,7 @@ function applyTry(t) {
   if (cur.exp.applyPreset) next = cur.exp.applyPreset(next);
   applyConfig(next, { quiet: true });
   if (cur.results.n > 0) resetResults();
-  state.trials = TRIAL_OPTIONS.includes(t.trials) ? t.trials : state.trials;
+  if (Number.isInteger(t.trials) && t.trials > 0) state.trials = t.trials;
   setSpeed(t.speed);
   persist();
   updateDock();

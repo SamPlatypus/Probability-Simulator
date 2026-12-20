@@ -53,7 +53,7 @@ export default {
       <p>C(n, k), the number of paths into bin k, makes <b>Pascal's triangle</b> — look at the pegs!</p>`,
     misconception: `<p><b>“The balls aim for the middle.”</b> No ball has a target — each bounce is a coin flip. The bell shape comes purely from counting paths.</p>`,
     tryThis: [
-      { label: 'Watch it build', text: '12 rows, 300 balls at Quick. The bins become a bell.', config: { rows: 12, p: 0.5 }, trials: 300, speed: 3 },
+      { label: 'Watch it build', text: '12 rows, 300 balls at Fast. The bins become a bell.', config: { rows: 12, p: 0.5 }, trials: 300, speed: 3 },
       { label: 'Tilt the board', text: 'Right-bounce chance 70%: the pile slides but keeps its shape.', config: { rows: 12, p: 0.7 }, trials: 3000, speed: 6 },
       { label: 'Tiny board', text: '2 rows: bins 0, 1, 2 at ¼, ½, ¼ — like flipping two coins.', config: { rows: 2, p: 0.5 }, trials: 400, speed: 4 },
     ],
